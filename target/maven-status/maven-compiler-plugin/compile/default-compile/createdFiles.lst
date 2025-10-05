@@ -1,0 +1,8 @@
+E_Commerce_Application_resources\ExtentReporterNG.class
+E_Commerce_Application\AbstractComponents\abstractComponent.class
+E_Commerce_Application\pageObjects\cartPage.class
+E_Commerce_Application\pageObjects\checkOutPage.class
+E_Commerce_Application\pageObjects\landingPage.class
+E_Commerce_Application\pageObjects\ordersPage.class
+E_Commerce_Application\pageObjects\confirmationPage.class
+E_Commerce_Application\pageObjects\productCatalogue.class

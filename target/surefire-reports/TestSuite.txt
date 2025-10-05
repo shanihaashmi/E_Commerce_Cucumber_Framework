@@ -1,0 +1,18 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 1.137 s <<< FAILURE! -- in TestSuite
+E_Commerce_Application_TestRunner.TestNGTestRunner.runScenario["Validate Error Message for Incorrect Password", "Error Validation for Login Functionality"](1) -- Time elapsed: 0.083 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.manage()" because "this.driver" is null
+	at E_Commerce_Application.TestComponents.BaseTest.initializeDriver(BaseTest.java:52)
+	at E_Commerce_Application.TestComponents.BaseTest.launchApplication(BaseTest.java:80)
+	at E_Commerce_Application_StepDefenitions.stepDefenitionImplementation.Navigate_to_Application_login_page(stepDefenitionImplementation.java:27)
+	at ✽.Navigate to Application login page(file:///C:/Users/Ashmi/eclipse-workspace/CucumberFrameworkDesign/src/test/java/E_Commerce_Application_FeatureFiles/ErrorValidationTests.feature:6)
+
+E_Commerce_Application_TestRunner.TestNGTestRunner.runScenario["Validate Error Message for Incorrect Password", "Error Validation for Login Functionality"](2) -- Time elapsed: 0.019 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.manage()" because "this.driver" is null
+	at E_Commerce_Application.TestComponents.BaseTest.initializeDriver(BaseTest.java:52)
+	at E_Commerce_Application.TestComponents.BaseTest.launchApplication(BaseTest.java:80)
+	at E_Commerce_Application_StepDefenitions.stepDefenitionImplementation.Navigate_to_Application_login_page(stepDefenitionImplementation.java:27)
+	at ✽.Navigate to Application login page(file:///C:/Users/Ashmi/eclipse-workspace/CucumberFrameworkDesign/src/test/java/E_Commerce_Application_FeatureFiles/ErrorValidationTests.feature:6)
+
